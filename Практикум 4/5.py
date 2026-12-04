@@ -1,9 +1,11 @@
 try:
     with open('input.txt', 'r', encoding='utf-8') as file:
-        a, b, c = map(int, file.read().split())
+        a = int(file.readline())
+        b = int(file.readline())
+        c = int(file.readline())
     result = a / b + c
 
-    with open('output.txt', 'w') as f:
+    with open('output.txt', 'w',encoding='utf-8') as f:
             f.write(str(result))
 
 
